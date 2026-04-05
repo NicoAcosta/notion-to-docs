@@ -1,0 +1,10 @@
+{
+  "name": "notion-to-docs",
+  "description": "Agent skill for pulling Notion content into local repos — syncing pages, downloading images, exporting to markdown",
+  "version": "1.0.0",
+  "author": { "name": "Nico Acosta" },
+  "homepage": "https://github.com/NicoAcosta/notion-to-docs",
+  "repository": "https://github.com/NicoAcosta/notion-to-docs",
+  "license": "MIT",
+  "keywords": ["agent-skill", "notion", "markdown", "docs", "sync"]
+}
